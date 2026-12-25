@@ -23,16 +23,44 @@
   </picture>
 </p>
 
-<sub>Counts reflect unique problem directories and solution files in this repository (not total LeetCode account submissions).</sub>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/statistics/lang-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/readme/statistics/lang-light.svg" />
+    <img alt="Solution Language Distribution" src="./assets/readme/statistics/lang-light.svg" width="100%" />
+  </picture>
+</p>
+
+<sub>Counts reflect unique problem directories and solution files in this repository.</sub>
+
+---
+
+## Topic Navigation
+
+<table>
+  <tr>
+    <td width="33%"><a href="#array"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/cards/topic-array-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/readme/cards/topic-array-light.svg" /><img alt="Array" src="./assets/readme/cards/topic-array-light.svg" width="100%" /></picture></a></td>
+    <td width="33%"><a href="#hash-table"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/cards/topic-hash-table-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/readme/cards/topic-hash-table-light.svg" /><img alt="Hash Table" src="./assets/readme/cards/topic-hash-table-light.svg" width="100%" /></picture></a></td>
+    <td width="33%"><a href="#dynamic-programming"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/cards/topic-dynamic-programming-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/readme/cards/topic-dynamic-programming-light.svg" /><img alt="Dynamic Programming" src="./assets/readme/cards/topic-dynamic-programming-light.svg" width="100%" /></picture></a></td>
+  </tr>
+  <tr>
+    <td width="33%"><a href="#two-pointers"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/cards/topic-two-pointers-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/readme/cards/topic-two-pointers-light.svg" /><img alt="Two Pointers" src="./assets/readme/cards/topic-two-pointers-light.svg" width="100%" /></picture></a></td>
+    <td width="33%"><a href="#binary-search"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/cards/topic-binary-search-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/readme/cards/topic-binary-search-light.svg" /><img alt="Binary Search" src="./assets/readme/cards/topic-binary-search-light.svg" width="100%" /></picture></a></td>
+    <td width="33%"><a href="#tree"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/cards/topic-tree-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/readme/cards/topic-tree-light.svg" /><img alt="Tree" src="./assets/readme/cards/topic-tree-light.svg" width="100%" /></picture></a></td>
+  </tr>
+</table>
 
 ---
 
 ## Overview & Usage
 
 - **Organization:** Each problem resides in its own numbered directory (`0001-two-sum/`, `0004-median-of-two-sorted-arrays/`, etc.) containing a problem `README.md` and its `Solution.java` / `solution.py` implementation.
-- **Note on Execution:** Most `.java` and `.py` files are LeetCode submission classes (`class Solution`) rather than standalone `main()` programs.
+- **Execution Note:** Most `.java` and `.py` files are LeetCode submission classes (`class Solution`) rather than standalone `main()` programs.
 
 ---
+
+<details>
+<summary><strong>Browse Complete Problem Index by Topic (100 Problems)</strong></summary>
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
@@ -419,8 +447,4 @@
 | [0239-sliding-window-maximum](./0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
 
----
-
-<p align="center">
-  <sub>Regenerate dashboard SVGs: <code>python scripts/generate_readme_assets.py</code></sub>
-</p>
+</details>

@@ -9,16 +9,13 @@
     </style>
   </defs>
   <rect width="1200" height="180" rx="12" fill="#0F172A" />
-  <rect x="0.5" y="0.5" width="1199" height="179" rx="11.5" fill="none" stroke="rgba(248,250,252,0.12)" />
+  <rect x="0.5" y="0.5" width="1199" height="179" rx="11.5" fill="none" stroke="rgba(248,250,252,0.14)" />
   <rect x="0" y="24" width="4" height="132" rx="2" fill="#F59E0B" />
-
   <g transform="translate(56, 0)">
     <text x="0" y="54" class="tag" fill="#F59E0B">ALGORITHMS · DATA STRUCTURES · PROBLEM SOLVING</text>
     <text x="0" y="102" class="h1" fill="#F8FAFC">LeetCode Solutions</text>
     <text x="0" y="136" class="sub" fill="#94A3B8">Structured Java and Python implementations organized by problem number and DSA topic.</text>
   </g>
-
-  <!-- Minimal Binary Tree / Complexity Motif -->
   <g transform="translate(980, 36)" fill="none" stroke="#F59E0B" stroke-width="1.8">
     <line x1="80" y1="22" x2="40" y2="58" stroke-opacity="0.55" />
     <line x1="80" y1="22" x2="120" y2="58" stroke-opacity="0.55" />
