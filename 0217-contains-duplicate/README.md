@@ -1,3 +1,8 @@
+<!-- PROBLEM_NAV_START -->
+[← Back to Problem Index](../README.md) &nbsp;|&nbsp; **Problem `0217-contains-duplicate`**
+
+---
+
 <h2><a href="https://leetcode.com/problems/contains-duplicate">217. Contains Duplicate</a></h2><h3>Easy</h3><hr><p>Given an integer array <code>nums</code>, return <code>true</code> if any value appears <strong>at least twice</strong> in the array, and return <code>false</code> if every element is distinct.</p>
 
 <p>&nbsp;</p>

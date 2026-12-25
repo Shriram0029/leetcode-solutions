@@ -1,3 +1,8 @@
+<!-- PROBLEM_NAV_START -->
+[← Back to Problem Index](../README.md) &nbsp;|&nbsp; **Problem `0292-nim-game`**
+
+---
+
 <h2><a href="https://leetcode.com/problems/nim-game">292. Nim Game</a></h2><h3>Easy</h3><hr><p>You are playing the following Nim Game with your friend:</p>
 
 <ul>

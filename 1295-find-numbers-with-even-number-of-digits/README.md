@@ -1,3 +1,8 @@
+<!-- PROBLEM_NAV_START -->
+[← Back to Problem Index](../README.md) &nbsp;|&nbsp; **Problem `1295-find-numbers-with-even-number-of-digits`**
+
+---
+
 <h2><a href="https://leetcode.com/problems/find-numbers-with-even-number-of-digits">1421. Find Numbers with Even Number of Digits</a></h2><h3>Easy</h3><hr><p>Given an array <code>nums</code> of integers, return how many of them contain an <strong>even number</strong> of digits.</p>
 
 <p>&nbsp;</p>

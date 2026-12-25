@@ -1,3 +1,8 @@
+<!-- PROBLEM_NAV_START -->
+[← Back to Problem Index](../README.md) &nbsp;|&nbsp; **Problem `0982-triples-with-bitwise-and-equal-to-zero`**
+
+---
+
 <h2><a href="https://leetcode.com/problems/triples-with-bitwise-and-equal-to-zero">1024. Triples with Bitwise AND Equal To Zero</a></h2><h3>Hard</h3><hr><p>Given an integer array nums, return <em>the number of <strong>AND triples</strong></em>.</p>
 
 <p>An <strong>AND triple</strong> is a triple of indices <code>(i, j, k)</code> such that:</p>

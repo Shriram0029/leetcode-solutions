@@ -1,3 +1,8 @@
+<!-- PROBLEM_NAV_START -->
+[← Back to Problem Index](../README.md) &nbsp;|&nbsp; **Problem `0718-maximum-length-of-repeated-subarray`**
+
+---
+
 <h2><a href="https://leetcode.com/problems/maximum-length-of-repeated-subarray">718. Maximum Length of Repeated Subarray</a></h2><h3>Medium</h3><hr><p>Given two integer arrays <code>nums1</code> and <code>nums2</code>, return <em>the maximum length of a subarray that appears in <strong>both</strong> arrays</em>.</p>
 
 <p>&nbsp;</p>

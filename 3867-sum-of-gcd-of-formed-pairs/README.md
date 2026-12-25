@@ -1,3 +1,8 @@
+<!-- PROBLEM_NAV_START -->
+[← Back to Problem Index](../README.md) &nbsp;|&nbsp; **Problem `3867-sum-of-gcd-of-formed-pairs`**
+
+---
+
 <h2><a href="https://leetcode.com/problems/sum-of-gcd-of-formed-pairs">4242. Sum of GCD of Formed Pairs</a></h2><h3>Medium</h3><hr><p>You are given an integer array <code>nums</code> of length <code>n</code>.</p>
 
 <p>Construct an array <code>prefixGcd</code> where for each index <code>i</code>:</p>

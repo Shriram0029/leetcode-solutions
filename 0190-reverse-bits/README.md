@@ -1,3 +1,8 @@
+<!-- PROBLEM_NAV_START -->
+[← Back to Problem Index](../README.md) &nbsp;|&nbsp; **Problem `0190-reverse-bits`**
+
+---
+
 <h2><a href="https://leetcode.com/problems/reverse-bits">190. Reverse Bits</a></h2><h3>Easy</h3><hr><p>Reverse bits of a given 32 bits signed integer.</p>
 
 <p>&nbsp;</p>
