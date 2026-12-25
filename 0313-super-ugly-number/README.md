@@ -1,3 +1,8 @@
+<!-- PROBLEM_NAV_START -->
+[← Back to Problem Index](../README.md) &nbsp;|&nbsp; **Problem `0313-super-ugly-number`**
+
+---
+
 <h2><a href="https://leetcode.com/problems/super-ugly-number">313. Super Ugly Number</a></h2><h3>Medium</h3><hr><p>A <strong>super ugly number</strong> is a positive integer whose prime factors are in the array <code>primes</code>.</p>
 
 <p>Given an integer <code>n</code> and an array of integers <code>primes</code>, return <em>the</em> <code>n<sup>th</sup></code> <em><strong>super ugly number</strong></em>.</p>

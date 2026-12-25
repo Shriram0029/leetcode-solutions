@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 108" width="380" height="108" role="img" aria-labelledby="tp-title tp-desc">
+  <title id="tp-title">Hash Table (23 problems)</title>
+  <desc id="tp-desc">Key-value bucket mapping — 23 documented problems.</desc>
+  <defs>
+    <style>
+      .tp-h { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; font-weight: 700; }
+      .tp-s { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; }
+      .tp-c { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; font-weight: 700; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="379" height="107" rx="10" fill="#F8FAFC" stroke="rgba(15,23,42,0.14)" />
+  <rect x="0" y="16" width="3.5" height="76" rx="1.75" fill="#D97706" />
+  <text x="20" y="34" class="tp-h" fill="#0F172A">Hash Table</text>
+  <text x="20" y="54" class="tp-s" fill="#475569">Key-value bucket mapping</text>
+  <text x="20" y="84" class="tp-c" fill="#EA580C">23 PROBLEMS →</text>
+  <rect x="284" y="28" width="22" height="14" rx="2" fill="none" stroke="#EA580C" stroke-width="1.4"/><line x1="306" y1="35" x2="334" y2="35" stroke="#D97706" stroke-width="1.4"/><rect x="334" y="28" width="26" height="14" rx="2" fill="#D97706" fill-opacity="0.2" stroke="#D97706" stroke-width="1.4"/><rect x="284" y="50" width="22" height="14" rx="2" fill="none" stroke="#EA580C" stroke-width="1.4"/><line x1="306" y1="57" x2="334" y2="57" stroke="#D97706" stroke-width="1.4"/><rect x="334" y="50" width="26" height="14" rx="2" fill="none" stroke="#D97706" stroke-width="1.4"/>
+</svg>

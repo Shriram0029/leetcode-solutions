@@ -1,3 +1,8 @@
+<!-- PROBLEM_NAV_START -->
+[← Back to Problem Index](../README.md) &nbsp;|&nbsp; **Problem `3658-gcd-of-odd-and-even-sums`**
+
+---
+
 <h2><a href="https://leetcode.com/problems/gcd-of-odd-and-even-sums">3995. GCD of Odd and Even Sums</a></h2><h3>Easy</h3><hr><p>You are given an integer <code>n</code>. Your task is to compute the <strong>GCD</strong> (greatest common divisor) of two values:</p>
 
 <ul>

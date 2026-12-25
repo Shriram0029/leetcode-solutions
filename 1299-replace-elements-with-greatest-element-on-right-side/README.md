@@ -1,3 +1,8 @@
+<!-- PROBLEM_NAV_START -->
+[← Back to Problem Index](../README.md) &nbsp;|&nbsp; **Problem `1299-replace-elements-with-greatest-element-on-right-side`**
+
+---
+
 <h2><a href="https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side">1231. Replace Elements with Greatest Element on Right Side</a></h2><h3>Easy</h3><hr><p>Given an array <code>arr</code>,&nbsp;replace every element in that array with the greatest element among the elements to its&nbsp;right, and replace the last element with <code>-1</code>.</p>
 
 <p>After doing so, return the array.</p>

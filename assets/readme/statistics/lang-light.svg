@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 86" width="1200" height="86" role="img" aria-labelledby="lg-title lg-desc">
+  <title id="lg-title">Solution Language Distribution</title>
+  <desc id="lg-desc">Java (97.0%) and Python (3.0%) solution file distribution.</desc>
+  <defs>
+    <style>
+      .l-lbl { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; }
+      .l-txt { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; font-weight: 500; }
+    </style>
+  </defs>
+  <rect width="1200" height="86" rx="10" fill="#F8FAFC" stroke="rgba(15,23,42,0.14)" />
+  <text x="28" y="26" class="l-lbl" fill="#475569">LANGUAGE DISTRIBUTION (BY SOLUTION FILE COUNT)</text>
+  <rect x="28" y="38" width="1102" height="12" rx="3" fill="#D97706" />
+  <rect x="1134" y="38" width="30" height="12" rx="3" fill="#EA580C" />
+  <circle cx="34" cy="68" r="4.5" fill="#D97706" />
+  <text x="46" y="72" class="l-txt" fill="#0F172A">Java: 98 (97.0%)</text>
+  <circle cx="214" cy="68" r="4.5" fill="#EA580C" />
+  <text x="226" y="72" class="l-txt" fill="#0F172A">Python: 3 (3.0%)</text>
+</svg>

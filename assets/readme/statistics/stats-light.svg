@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-labelledby="st-title st-desc">
+  <title id="st-title">Repository Problem-Solving Statistics</title>
+  <desc id="st-desc">Verified counts of unique problems and solution files in this repository.</desc>
+  <defs>
+    <style>
+      .s-lbl { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 1.4px; }
+      .s-val { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 26px; font-weight: 700; }
+      .s-sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; font-weight: 500; }
+    </style>
+  </defs>
+  <rect width="1200" height="120" rx="10" fill="#FFFFFF" />
+  <rect x="0.5" y="0.5" width="1199" height="119" rx="9.5" fill="none" stroke="rgba(15,23,42,0.14)" />
+  <g transform="translate(24, 16)">
+    <rect width="276" height="88" rx="8" fill="#F8FAFC" stroke="rgba(15,23,42,0.14)" />
+    <rect x="0" y="16" width="3.5" height="56" rx="1.75" fill="#D97706" />
+    <text x="18" y="26" class="s-lbl" fill="#475569">UNIQUE PROBLEMS</text>
+    <text x="18" y="56" class="s-val" fill="#0F172A">100</text>
+    <text x="18" y="75" class="s-sub" fill="#D97706">Documented in repo</text>
+  </g>
+  <g transform="translate(316, 16)">
+    <rect width="276" height="88" rx="8" fill="#F8FAFC" stroke="rgba(15,23,42,0.14)" />
+    <rect x="0" y="16" width="3.5" height="56" rx="1.75" fill="#EA580C" />
+    <text x="18" y="26" class="s-lbl" fill="#475569">SOLUTION FILES</text>
+    <text x="18" y="56" class="s-val" fill="#0F172A">101</text>
+    <text x="18" y="75" class="s-sub" fill="#EA580C">Java &amp; Python total</text>
+  </g>
+  <g transform="translate(608, 16)">
+    <rect width="276" height="88" rx="8" fill="#F8FAFC" stroke="rgba(15,23,42,0.14)" />
+    <rect x="0" y="16" width="3.5" height="56" rx="1.75" fill="#D97706" />
+    <text x="18" y="26" class="s-lbl" fill="#475569">JAVA SOLUTIONS</text>
+    <text x="18" y="56" class="s-val" fill="#0F172A">98</text>
+    <text x="18" y="75" class="s-sub" fill="#D97706">Primary DSA language</text>
+  </g>
+  <g transform="translate(900, 16)">
+    <rect width="276" height="88" rx="8" fill="#F8FAFC" stroke="rgba(15,23,42,0.14)" />
+    <rect x="0" y="16" width="3.5" height="56" rx="1.75" fill="#EA580C" />
+    <text x="18" y="26" class="s-lbl" fill="#475569">PYTHON SOLUTIONS</text>
+    <text x="18" y="56" class="s-val" fill="#0F172A">3</text>
+    <text x="18" y="75" class="s-sub" fill="#EA580C">Secondary language</text>
+  </g>
+</svg>

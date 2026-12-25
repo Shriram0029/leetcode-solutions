@@ -1,3 +1,8 @@
+<!-- PROBLEM_NAV_START -->
+[← Back to Problem Index](../README.md) &nbsp;|&nbsp; **Problem `1518-water-bottles`**
+
+---
+
 <h2><a href="https://leetcode.com/problems/water-bottles">1642. Water Bottles</a></h2><h3>Easy</h3><hr><p>There are <code>numBottles</code> water bottles that are initially full of water. You can exchange <code>numExchange</code> empty water bottles from the market with one full water bottle.</p>
 
 <p>The operation of drinking a full water bottle turns it into an empty bottle.</p>
