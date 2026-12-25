@@ -59,9 +59,6 @@
 
 ---
 
-<details>
-<summary><strong>Browse Complete Problem Index by Topic (100 Problems)</strong></summary>
-
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Array
@@ -447,4 +444,3 @@
 | [0239-sliding-window-maximum](./0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
 
-</details>
